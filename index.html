@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+        <script src="script.js"></script>
+        <title>Pomodoro Timer</title>
+    </head>
+    <body class="mode-start">
+        <h1 class="title">Pomodoro Timer</h1>
+        <div id="container" class="container">
+            <div class="nav-container">
+                <button id="switch-to-pomodoro" class="nav-button"
+                    onclick="switchToPomodoroTimer()">Start</button>
+                <button id="switch-to-break" class="nav-button"
+                    onclick="switchToBreakTimer()">Break</button>
+            </div>
+            <div class="time-container">
+                <button id="decrease" class="pomodoro-button"
+                    onclick="decreaseTimer()">-</button>
+                <p id="time" class="time"></p>
+                <button id="increase" class="pomodoro-button"
+                    onclick="increaseTimer()">+</button>
+            </div>
+
+            <div class="button-container" id="button-container">
+                <div class="start-reset-container" id="start-reset-container">
+                    <button id="start-button" class="primary-button"
+                        onclick="startTimer()">Start Pomodoro</button>
+                    <button id="reset-button" class="secondary-button"
+                        onclick="resetTimer()">Reset</button>
+                </div>
+                <button alt="Finish Session" onclick="finishPomodoroSession()"
+                    id="finish-session-button" class="finish-session-button"><i
+                        class="fas fa-forward"></i></button>
+            </div>
+
+        </div>
+        <div class="session-container"">
+            <p id="session-count">Today's Focus Sessions:
+                <span
+                    id="session-counter">0</span></p>
+            <p>Today's Focus Time: <span id="focus-time"></span></p>
+            <button id="reset-session-button" class="primary-button"
+                onclick="resetSession()">Reset Session</button>
+        </div>
+    </body>
+</html>
